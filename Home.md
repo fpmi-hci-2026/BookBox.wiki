@@ -10,3 +10,4 @@
 - [API проекта](API‐проекта)
 - [Презентация проекта](Презентация-проекта)
 - [EventStorming — ЛР3, задание 5](EventStorming)
+- [Event Modeling — ЛР3, задание 6](Event-Modeling)
